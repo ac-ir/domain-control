@@ -1,0 +1,8 @@
+cloudflare==2.19.2 #https://github.com/cloudflare/python-cloudflare
+tldextract
+xmltodict 
+requests[socks] 
+argcomplete
+loguru
+PySocks
+argcomplete 

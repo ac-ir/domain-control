@@ -1,0 +1,3 @@
+API_CF=""
+API_NS=""
+PROXY="socks5://login:password@1.1.1.1:80"
